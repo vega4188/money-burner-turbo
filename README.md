@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.png" alt="Money Burner Turbo logo" width="220">
+
 ```text
 ███╗   ███╗██████╗ ████████╗
 ████╗ ████║██╔══██╗╚══██╔══╝
@@ -205,6 +207,8 @@ Full playbook: [`money-burner-turbo/filters/platform-playbook.md`](money-burner-
 .
 ├── README.md
 ├── LICENSE
+├── assets/
+│   └── logo.png
 └── money-burner-turbo/
     ├── SKILL.md
     └── filters/
