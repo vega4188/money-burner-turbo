@@ -1,0 +1,60 @@
+# Money Burner Turbo mute words ES/EN
+# Paste into platform mute / hidden words / keyword filters where supported.
+
+# Money / guru
+gana dinero con IA
+dinero facil
+ingresos pasivos
+hazte rico
+secreto millonario
+nadie te dice esto
+los ricos no quieren que sepas
+make money with AI
+passive income
+get rich quick
+millionaire secret
+nobody tells you this
+rich people don't want you to know
+
+# Faceless automation
+canal automatizado
+videos sin rostro
+faceless channel
+faceless youtube
+automation channel
+ai automation income
+money printer
+cash cow channel
+
+# Engagement bait
+comenta yo
+comenta quiero
+espera el final
+no vas a creer
+esto cambiara tu vida
+comment below
+wait for the end
+you won't believe
+this will change your life
+watch till the end
+
+# Slop topics
+datos curiosos IA
+historias de terror IA
+mindset millonario
+psicologia oscura
+dark psychology
+stoic mindset
+sigma mindset
+ai facts
+scary stories ai
+history facts ai
+
+# Fake expert / health / finance
+doctor IA
+cura milagrosa
+invierte y gana
+cripto garantizado
+miracle cure
+guaranteed crypto
+ai doctor

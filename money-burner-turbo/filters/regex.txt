@@ -1,0 +1,12 @@
+# Regex filters, case-insensitive where supported
+
+(?i)(make money|earn money|passive income).{0,40}(ai|chatgpt|automation|faceless)
+(?i)(gana|ganar|haz) dinero.{0,40}(ia|chatgpt|automatiz|sin rostro)
+(?i)(faceless|automation|cash cow).{0,30}(channel|youtube|tiktok|reels)
+(?i)(nadie|ningun rico|los ricos).{0,40}(te dice|quiere que sepas|secreto)
+(?i)(nobody|rich people).{0,40}(tells you|don't want you to know|secret)
+(?i)(wait for|watch till|espera).{0,20}(the end|el final)
+(?i)(comment|comenta).{0,20}(below|yo|quiero|info|link)
+(?i)(dark psychology|psicologia oscura|sigma mindset|stoic mindset)
+(?i)(ai|ia).{0,20}(facts|datos curiosos|scary stories|historias de terror)
+(?i)(miracle cure|cura milagrosa|guaranteed|garantizado).{0,30}(crypto|cripto|money|dinero|health|salud)
